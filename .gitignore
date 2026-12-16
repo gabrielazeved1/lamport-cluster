@@ -1,0 +1,22 @@
+# material local, fora do repositório
+CLAUDE.md
+.claude/
+estudos/
+operacao-sentinel/
+*.pdf
+
+# build
+rust-app/target/
+
+# saídas geradas pelos scripts (só a pasta é versionada)
+evidencias/*
+!evidencias/.gitkeep
+
+# configuração local
+.env
+
+# sistema e editores
+.DS_Store
+.vscode/
+.idea/
+*.swp
