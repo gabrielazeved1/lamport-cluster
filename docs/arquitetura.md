@@ -44,7 +44,7 @@ acontece na rede interna.
 
 Decisões de contêiner:
 
-- **Imagem em duas etapas**: compila em `rust:1.94-slim-bookworm` e roda em
+- **Imagem em duas etapas**: compila em `rust:1.100-slim-bookworm` e roda em
   `gcr.io/distroless/cc-debian12:nonroot`, que não tem shell nem gerenciador de pacotes, com usuário
   sem privilégios. A camada de dependências fica em cache separada do código.
 - **Healthcheck sem curl**: o próprio binário responde `--healthcheck`, abrindo uma conexão TCP para
