@@ -1,4 +1,4 @@
-FROM rust:1.94-slim-bookworm AS build
+FROM rust:1.100-slim-bookworm AS build
 WORKDIR /src
 
 # camada só com dependências: muda pouco e fica em cache
