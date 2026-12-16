@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: /rust-app
+    schedule: { interval: monthly }
+    groups:
+      dependencias:
+        patterns: ["*"]
+  - package-ecosystem: docker
+    directory: /rust-app
+    schedule: { interval: monthly }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
